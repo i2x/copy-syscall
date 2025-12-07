@@ -1,0 +1,10 @@
+services:
+  cdev:
+    build: .
+    container_name: cdev
+    working_dir: /app
+    volumes:
+      - ./:/app
+    tty: true       # เปิดโหมด interactive
+    stdin_open: true
+    command: bash   # เข้า bash ให้เลย
